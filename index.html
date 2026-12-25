@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Animator vs. Animation The GAME: H4CK3R ATTACK</title>
+  <link rel="stylesheet" href="css/windows-xp.css">
+  <link rel="stylesheet" href="css/paint.css">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/effects.css">
+</head>
+<body>
+  <main id="desktop" aria-label="Windows XP desktop">
+    <div class="desktop-icons">
+      <button class="desktop-icon" data-open="paint"><span class="icon-art paint-icon">▧</span><span>Paint</span></button>
+      <button class="desktop-icon" data-open="computer"><span class="icon-art computer-icon">▣</span><span>My Computer</span></button>
+      <button class="desktop-icon" data-open="recycle"><span class="icon-art recycle-icon">♲</span><span>Recycle Bin</span></button>
+    </div>
+    <section id="paint-window" class="window paint-window active" aria-label="Paint">
+      <header class="titlebar" id="paint-titlebar"><span class="title-left"><span class="mini-paint">▧</span> untitled - Paint</span><div class="window-controls"><button aria-label="Minimize">_</button><button aria-label="Maximize">□</button><button id="close-paint" class="close" aria-label="Close">×</button></div></header>
+      <nav class="paint-menu"><span>File</span><span>Edit</span><span>View</span><span>Image</span><span>Colors</span><span>Help</span></nav>
+      <div class="paint-toolbar">
+        <div class="tool-grid" id="tool-grid">
+          <button class="tool selected" data-tool="pencil" title="Pencil">✎</button><button class="tool" data-tool="brush" title="Brush">🖌</button>
+          <button class="tool" data-tool="eraser" title="Eraser">▰</button><button class="tool" data-tool="fill" title="Fill">▨</button>
+          <button class="tool" data-tool="line" title="Line">／</button><button class="tool" data-tool="rect" title="Rectangle">□</button>
+          <button class="tool" data-tool="ellipse" title="Ellipse">◯</button><button class="tool" data-tool="select" title="Select">▧</button>
+        </div>
+        <div class="tool-options"><b>Tool options</b><div class="stroke-options"><button data-size="2" class="size selected">━</button><button data-size="5" class="size">━━</button><button data-size="10" class="size">━━━</button></div><small>Foreground</small><div id="fg-preview"></div></div>
+      </div>
+      <div class="canvas-wrap"><canvas id="paint-canvas" width="760" height="430"></canvas><div id="victim-layer" aria-hidden="true"></div></div>
+      <div class="paint-colors"><div class="current-colors"><span id="current-color"></span><small>Color 1</small></div><div id="palette"></div></div>
+      <footer class="paint-status"><span id="status-message">For Help, click Help Topics on the Help Menu</span><span>760 × 430px</span></footer>
+    </section>
+    <section id="computer-window" class="window small-window hidden"><header class="titlebar"><span>My Computer</span><button class="close-window">×</button></header><div class="explorer-content"><div class="drive">💽 <b>Local Disk (C:)</b></div><div class="drive">📁 <b>Documents and Settings</b></div><div class="drive">📁 <b>Program Files</b></div></div></section>
+    <section id="recycle-window" class="window small-window hidden"><header class="titlebar"><span>Recycle Bin</span><button class="close-window">×</button></header><div class="explorer-content">The Recycle Bin is empty.</div></section>
+    <div id="start-menu" class="start-menu hidden"><div class="start-user">Administrator</div><div class="start-columns"><div><button data-open="paint">▧ Paint</button><button data-open="computer">▣ My Computer</button><button>✉ Outlook Express</button><button>🌐 Internet Explorer</button></div><div><button>My Documents</button><button>My Pictures</button><button>Control Panel</button><button>Help and Support</button></div></div><div class="start-bottom"><span>All Programs ▶</span><span>Log Off　 Turn Off Computer</span></div></div>
+    <div id="game-hud"><div><b>ANIMATOR VS. ANIMATION</b><span>LEVEL 1 — VICTIM</span></div><div class="health-wrap"><label>VICTIM</label><div class="health"><i id="victim-health"></i></div><span id="health-value">100%</span></div><div id="objective">Stop Victim from destroying Paint.</div></div>
+    <div id="intro-overlay"><div class="intro-card"><div class="intro-logo">Animator vs. Animation<br><strong>THE GAME</strong></div><h1>H4CK3R ATTACK</h1><p>LEVEL 1: VICTIM</p><p class="intro-copy">The animation has come to life. Use your cursor to fight back before Victim destroys Paint.</p><button id="start-game" class="xp-button">START GAME</button><small>Move the mouse to control the cursor. Click and drag to interact.</small></div></div>
+    <div id="game-over" class="hidden"><div class="bsod"><h1>A problem has been detected and Windows has been shut down to prevent damage.</h1><p>THE ANIMATION HAS DESTROYED THE SYSTEM.</p><p>*** STOP: 0x0000007B (ANIMATION侵入)</p><button id="retry-game">RESTART LEVEL</button></div></div>
+    <div class="taskbar"><button id="start-button"><span class="windows-flag">✿</span> start</button><div class="taskbar-app active-task">▧ untitled - Paint</div><div class="tray"><span>🔊</span><span id="clock">12:00 AM</span></div></div>
+  </main>
+  <script src="js/windows.js"></script><script src="js/paint.js"></script><script src="js/mouse.js"></script><script src="js/animation.js"></script><script src="js/victim.js"></script><script src="js/progression.js"></script><script src="js/gameover.js"></script><script src="js/main.js"></script>
+</body></html>
