@@ -1,0 +1,4 @@
+(() => {
+ let complete=false;
+ window.addEventListener('victimdefeated',()=>{if(complete)return;complete=true;setTimeout(()=>{const box=document.createElement('div');box.style.cssText='position:absolute;inset:0;z-index:105;background:#06172dcc;display:grid;place-items:center';box.innerHTML='<div style="background:#f4f4f4;padding:30px 45px;border:2px solid #78a9e4;text-align:center;color:#173c6a"><h1>LEVEL COMPLETE</h1><p>VICTIM DEFEATED</p><p>THE NEXT LEVEL WILL BE AVAILABLE IN A FUTURE BUILD.</p><button class="xp-button" id="continue-button">CONTINUE</button></div>';document.getElementById('desktop').appendChild(box);document.getElementById('continue-button').onclick=()=>{box.remove();document.getElementById('intro-overlay').style.display='grid'}},700)});
+})();
