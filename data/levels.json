@@ -1,0 +1,21 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "name": "VICTIM",
+      "status": "prototype",
+      "source": "Animation vs. Animator 1"
+    },
+    {
+      "id": 2,
+      "name": "THE CHOSEN ONE",
+      "status": "planned"
+    },
+    {
+      "id": 3,
+      "name": "H4CK3R (THE VICTIM RETURN)",
+      "status": "planned",
+      "secret": true
+    }
+  ]
+}
